@@ -1,0 +1,37 @@
+{
+  "business": "Taste of Soul",
+  "vertical": "restaurant",
+  "category": "Soul food",
+  "city": "Baltimore MD",
+  "slug": "taste-of-soul",
+  "art_direction": "Chile-flame restaurant; bold cantina energy",
+  "theme_key": "chile-charcoal",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#1A1210",
+    "paper": "#FFF8F3",
+    "accent": "#E6392B",
+    "secondary": "#F4C430"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(410) 314-6730",
+    "address": "2101 W North Ave, Baltimore MD 21217",
+    "email": "tasteofsoul2017@yahoo.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
